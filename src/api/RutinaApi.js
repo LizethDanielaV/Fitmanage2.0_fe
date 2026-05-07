@@ -1,4 +1,4 @@
-const API_URL = `${import.meta.env.VITE_BACKEND_URL}/rutina/chatbot`;
+const API_URL = `${import.meta.env.VITE_URL_BACKEND}/rutina/chatbot`;
 import axios from 'axios';
 
 export const generarRutina = async ({ message, altura, peso, objetivo, nombre }) => {

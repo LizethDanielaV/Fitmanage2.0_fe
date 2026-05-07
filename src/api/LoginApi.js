@@ -1,9 +1,9 @@
-const API_URL = import.meta.env.VITE_BACKEND_URL;
+const API_URL = import.meta.env.VITE_URL_BACKEND;
 const API_URL_LOGIN = `${API_URL}/auth/login`;
 
 //const API_URL = "https://fitmanageback-production.up.railway.app/auth/login";
 
-console.log("URL del backend:", import.meta.env.VITE_BACKEND_URL);
+console.log("URL del backend:", import.meta.env.VITE_URL_BACKEND);
 
 export const login = async ({ DNI, contraseña }) => {
   try {

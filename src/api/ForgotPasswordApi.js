@@ -1,5 +1,5 @@
 import axios from "axios";
-const API_URL = import.meta.env.VITE_BACKEND_URL;
+const API_URL = import.meta.env.VITE_URL_BACKEND;
 
 //const API_URL = "https://fitmanageback-production.up.railway.app/auth/forgot-password";
 

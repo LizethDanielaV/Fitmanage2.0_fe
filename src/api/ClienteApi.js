@@ -1,5 +1,5 @@
 
-const API_URL = `${import.meta.env.VITE_BACKEND_URL}/clientes`;
+const API_URL = `${import.meta.env.VITE_URL_BACKEND}/clientes`;
 
 export const registrarCliente = async (datos) => {
   try {

@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_BACKEND_URL;
+const API_URL = import.meta.env.VITE_URL_BACKEND;
 
 
 export const enviarNuevaContraseña = async (token, contraseña) => {
